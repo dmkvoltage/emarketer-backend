@@ -1,0 +1,346 @@
+INFO 2025-10-22 05:32:15,897 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 05:34:08,831 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/views.py changed, reloading.
+INFO 2025-10-22 05:34:09,748 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 05:35:23,859 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 05:36:41,672 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 05:38:43,534 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 05:38:48,134 basehttp "GET / HTTP/1.1" 200 2249
+INFO 2025-10-22 05:38:48,182 basehttp "GET /static/drf-yasg/style.css HTTP/1.1" 200 1047
+INFO 2025-10-22 05:38:48,194 basehttp "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 200 2093
+INFO 2025-10-22 05:38:48,196 basehttp "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 200 56904
+INFO 2025-10-22 05:38:48,200 basehttp "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 200 145206
+INFO 2025-10-22 05:38:48,210 basehttp "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 200 322863
+INFO 2025-10-22 05:38:48,211 basehttp "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 200 15480
+INFO 2025-10-22 05:38:48,213 basehttp "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 200 1046583
+INFO 2025-10-22 05:38:48,535 basehttp "GET /?format=openapi HTTP/1.1" 200 25482
+INFO 2025-10-22 05:38:48,542 basehttp "GET /static/drf-yasg/swagger-ui-dist/favicon-32x32.png HTTP/1.1" 200 628
+WARNING 2025-10-22 05:39:11,554 log Not Found: /accounts/login/
+WARNING 2025-10-22 05:39:11,556 basehttp "GET /accounts/login/?next=/ HTTP/1.1" 404 3433
+WARNING 2025-10-22 05:39:11,603 log Not Found: /favicon.ico
+WARNING 2025-10-22 05:39:11,604 basehttp "GET /favicon.ico HTTP/1.1" 404 3414
+INFO 2025-10-22 05:39:39,038 basehttp "GET / HTTP/1.1" 200 2249
+INFO 2025-10-22 05:39:39,333 basehttp "GET /?format=openapi HTTP/1.1" 200 25482
+INFO 2025-10-22 05:39:47,962 basehttp "GET /admin HTTP/1.1" 301 0
+INFO 2025-10-22 05:39:47,982 basehttp "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-10-22 05:39:47,999 basehttp "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4191
+INFO 2025-10-22 05:39:48,073 basehttp "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+INFO 2025-10-22 05:39:48,082 basehttp "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+INFO 2025-10-22 05:39:48,090 basehttp "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+INFO 2025-10-22 05:39:48,082 basehttp "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2025-10-22 05:39:48,089 basehttp "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2025-10-22 05:39:48,082 basehttp "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2025-10-22 05:39:48,096 basehttp "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+INFO 2025-10-22 05:40:00,033 basehttp "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2025-10-22 05:40:00,052 basehttp "GET /admin/ HTTP/1.1" 200 15892
+INFO 2025-10-22 05:40:00,113 basehttp "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2025-10-22 05:40:00,161 basehttp "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2025-10-22 05:40:00,161 basehttp "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+INFO 2025-10-22 05:40:00,162 basehttp "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2025-10-22 05:40:28,622 basehttp "GET /admin/trending/trendingcategory/ HTTP/1.1" 200 15177
+INFO 2025-10-22 05:40:28,639 basehttp "GET /static/admin/css/changelists.css HTTP/1.1" 200 6878
+INFO 2025-10-22 05:40:28,648 basehttp "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2025-10-22 05:40:28,650 basehttp "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2025-10-22 05:40:28,650 basehttp "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2025-10-22 05:40:28,658 basehttp "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2025-10-22 05:40:28,659 basehttp "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2025-10-22 05:40:28,659 basehttp "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2025-10-22 05:40:28,660 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 05:40:28,662 basehttp "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2025-10-22 05:40:28,665 basehttp "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2025-10-22 05:40:28,705 basehttp "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+INFO 2025-10-22 05:40:28,706 basehttp "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2025-10-22 05:40:28,727 basehttp "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2025-10-22 05:40:32,226 basehttp "GET /admin/trending/trendingcategory/add/ HTTP/1.1" 200 18204
+INFO 2025-10-22 05:40:32,248 basehttp "GET /static/admin/css/forms.css HTTP/1.1" 200 8525
+INFO 2025-10-22 05:40:32,248 basehttp "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2025-10-22 05:40:32,252 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 05:40:32,256 basehttp "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2025-10-22 05:40:32,292 basehttp "GET /static/admin/css/widgets.css HTTP/1.1" 200 11973
+INFO 2025-10-22 05:40:39,162 basehttp "GET /admin/trending/trendingcategory/ HTTP/1.1" 200 15177
+INFO 2025-10-22 05:40:43,098 basehttp "GET /admin/trending/trending/ HTTP/1.1" 200 17756
+INFO 2025-10-22 05:40:43,117 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 05:40:49,182 basehttp "GET /admin/trending/trending/add/ HTTP/1.1" 200 40703
+INFO 2025-10-22 05:40:49,204 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 05:40:49,205 basehttp "GET /static/admin/js/calendar.js HTTP/1.1" 200 9141
+INFO 2025-10-22 05:40:49,205 basehttp "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19319
+INFO 2025-10-22 05:40:49,209 basehttp "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 200 392
+INFO 2025-10-22 05:40:49,293 basehttp "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1086
+INFO 2025-10-22 05:40:49,294 basehttp "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 677
+INFO 2025-10-22 05:40:58,878 basehttp "GET /admin/trending/trending/ HTTP/1.1" 200 17756
+INFO 2025-10-22 05:48:28,014 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 05:49:41,529 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/backend/settings.py changed, reloading.
+INFO 2025-10-22 05:49:42,224 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 05:55:57,510 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/backend/settings.py changed, reloading.
+INFO 2025-10-22 05:55:58,236 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 05:56:20,816 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/scrapers.py changed, reloading.
+INFO 2025-10-22 05:56:21,639 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 05:56:31,303 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/scrapers.py changed, reloading.
+INFO 2025-10-22 05:56:32,007 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 05:56:33,821 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/scrapers.py changed, reloading.
+INFO 2025-10-22 05:56:34,822 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 05:56:48,007 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/tasks.py changed, reloading.
+INFO 2025-10-22 05:56:48,789 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 05:56:54,799 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/tasks.py changed, reloading.
+INFO 2025-10-22 05:56:55,623 autoreload Watching for file changes with StatReloader
+WARNING 2025-10-22 05:59:40,491 log Forbidden: /api/trending/admin/trigger-scrape/
+WARNING 2025-10-22 05:59:40,491 basehttp "POST /api/trending/admin/trigger-scrape/ HTTP/1.1" 403 82
+INFO 2025-10-22 06:07:27,694 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 06:08:48,760 tasks ================================================================================
+INFO 2025-10-22 06:08:48,760 tasks Starting daily trending content scraping task
+INFO 2025-10-22 06:08:48,760 tasks ================================================================================
+INFO 2025-10-22 06:08:48,770 scrapers Starting comprehensive trending scrape...
+WARNING 2025-10-22 06:08:48,777 scrapers NewsAPI key not configured
+WARNING 2025-10-22 06:08:49,943 scrapers HTTP 404 for https://trends.google.com/trends/trendingsearches/daily/rss?geo=US
+WARNING 2025-10-22 06:08:50,588 scrapers HTTP 404 for https://trends.google.com/trends/trendingsearches/daily/rss?geo=US
+WARNING 2025-10-22 06:08:51,239 scrapers HTTP 404 for https://trends.google.com/trends/trendingsearches/daily/rss?geo=US
+INFO 2025-10-22 06:08:54,010 scrapers Scraped 169 items from all sources
+INFO 2025-10-22 06:08:54,011 tasks Retrieved 169 raw trending items
+WARNING 2025-10-22 06:09:33,330 log Forbidden: /api/trending/admin/trigger-scrape/
+WARNING 2025-10-22 06:09:33,331 basehttp "POST /api/trending/admin/trigger-scrape/ HTTP/1.1" 403 82
+INFO 2025-10-22 06:09:55,969 basehttp "GET /admin/trending/trending/ HTTP/1.1" 200 17756
+INFO 2025-10-22 06:09:55,991 basehttp "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:55,991 basehttp "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:55,993 basehttp "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:55,995 basehttp "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:55,996 basehttp "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:55,998 basehttp "GET /static/admin/css/forms.css HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:55,998 basehttp "GET /static/admin/css/changelists.css HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:55,999 basehttp "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:56,001 basehttp "GET /static/admin/js/jquery.init.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:56,003 basehttp "GET /static/admin/js/core.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:56,003 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:09:56,039 basehttp "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:56,041 basehttp "GET /static/admin/js/urlify.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:56,041 basehttp "GET /static/admin/js/actions.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:56,044 basehttp "GET /static/admin/css/widgets.css HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:56,048 basehttp "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:56,049 basehttp "GET /static/admin/js/prepopulate.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:56,088 basehttp "GET /static/admin/img/search.svg HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:56,119 basehttp "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:56,138 basehttp "GET /static/admin/js/filters.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:56,143 basehttp "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:56,143 basehttp "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:56,144 basehttp "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 304 0
+INFO 2025-10-22 06:09:57,869 basehttp "GET /admin/trending/trendingcategory/ HTTP/1.1" 200 15177
+INFO 2025-10-22 06:09:57,890 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:10:00,247 basehttp "GET /admin/trending/scrapinglog/ HTTP/1.1" 200 19667
+INFO 2025-10-22 06:10:00,267 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:10:00,335 basehttp "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
+INFO 2025-10-22 06:10:02,524 basehttp "GET /admin/trending/scrapinglog/3f0a0ec6-29b1-47e6-8321-ca96e1afa85a/change/ HTTP/1.1" 200 22716
+INFO 2025-10-22 06:10:02,546 basehttp "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:10:02,548 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:10:02,548 basehttp "GET /static/admin/js/change_form.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:10:07,035 basehttp "GET /admin/trending/scrapinglog/ HTTP/1.1" 200 19667
+INFO 2025-10-22 06:10:07,057 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:10:08,978 basehttp "GET /admin/trending/trendingsource/ HTTP/1.1" 200 17398
+INFO 2025-10-22 06:10:08,999 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:10:11,789 basehttp "GET /admin/trending/dailytrendingreport/ HTTP/1.1" 200 17034
+INFO 2025-10-22 06:10:11,807 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:12:56,538 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/tasks.py changed, reloading.
+INFO 2025-10-22 06:12:57,401 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 06:13:00,719 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/tasks.py changed, reloading.
+INFO 2025-10-22 06:13:01,328 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 06:13:05,643 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/tasks.py changed, reloading.
+INFO 2025-10-22 06:13:06,297 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 06:13:08,565 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/tasks.py changed, reloading.
+INFO 2025-10-22 06:13:09,292 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 06:13:10,571 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/tasks.py changed, reloading.
+INFO 2025-10-22 06:13:11,289 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 06:13:12,555 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/tasks.py changed, reloading.
+INFO 2025-10-22 06:13:13,300 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 06:13:14,666 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/tasks.py changed, reloading.
+INFO 2025-10-22 06:13:15,313 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 06:13:18,596 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/tasks.py changed, reloading.
+INFO 2025-10-22 06:13:19,240 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 06:13:23,125 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/tasks.py changed, reloading.
+INFO 2025-10-22 06:13:23,885 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 06:13:31,987 autoreload /home/kingo/Desktop/Kunshort/Project1/backend/trending/scrapers.py changed, reloading.
+INFO 2025-10-22 06:13:32,696 autoreload Watching for file changes with StatReloader
+INFO 2025-10-22 06:14:26,443 tasks ================================================================================
+INFO 2025-10-22 06:14:26,443 tasks Starting daily trending content scraping task
+INFO 2025-10-22 06:14:26,443 tasks ================================================================================
+INFO 2025-10-22 06:14:26,452 scrapers Starting comprehensive trending scrape...
+WARNING 2025-10-22 06:14:26,457 scrapers NewsAPI key not configured
+WARNING 2025-10-22 06:14:28,004 scrapers HTTP 404 for https://trends.google.com/trends/trendingsearches/daily/rss?geo=US
+WARNING 2025-10-22 06:14:28,664 scrapers HTTP 404 for https://trends.google.com/trends/trendingsearches/daily/rss?geo=US
+WARNING 2025-10-22 06:14:30,031 scrapers HTTP 404 for https://trends.google.com/trends/trendingsearches/daily/rss?geo=US
+INFO 2025-10-22 06:14:32,795 scrapers Scraped 169 items from all sources
+INFO 2025-10-22 06:14:32,796 tasks Retrieved 169 raw trending items
+INFO 2025-10-22 06:14:32,796 scrapers Starting content enrichment for up to 100 items...
+DEBUG 2025-10-22 06:14:32,797 scrapers Enriching item 1/100: ‘I Gave Up My Salary’: Trump Goes on Incoherent Ramble Trying to Explain Why He’s Suing the DOJ for $239 Million from https://reddit.com/r/law/comments/1ocweey/i_gave_up_my_salary_trump_goes_on_incoherent/
+DEBUG 2025-10-22 06:14:37,272 scrapers Enriching item 2/100: Man goes scorched earth on ICE agents kidnapping people in his hometown from https://reddit.com/r/PublicFreakout/comments/1ocuone/man_goes_scorched_earth_on_ice_agents_kidnapping/
+DEBUG 2025-10-22 06:14:39,425 scrapers Enriching item 3/100: Social Security, Medicare and Medicaid are 'Going to Be Gone,' Donald Trump Warns from https://reddit.com/r/politics/comments/1ocucsp/social_security_medicare_and_medicaid_are_going/
+DEBUG 2025-10-22 06:14:41,944 scrapers Enriching item 4/100: This is the power and core difference between the #1 ranked UFC fighter and a normal guy from https://reddit.com/r/interestingasfuck/comments/1octqc0/this_is_the_power_and_core_difference_between_the/
+DEBUG 2025-10-22 06:14:44,571 scrapers Enriching item 5/100: It’s fine, I didn’t want to have fun anyway. from https://reddit.com/r/povertyfinance/comments/1oct0nm/its_fine_i_didnt_want_to_have_fun_anyway/
+DEBUG 2025-10-22 06:14:46,549 scrapers Enriching item 6/100: Tony Hawk at 52 landing possibly his last 720 from https://reddit.com/r/nextfuckinglevel/comments/1ocsdt3/tony_hawk_at_52_landing_possibly_his_last_720/
+DEBUG 2025-10-22 06:14:49,029 scrapers Enriching item 7/100: ICE agents complained about treatment from https://reddit.com/r/CringeTikToks/comments/1octtc2/ice_agents_complained_about_treatment/
+DEBUG 2025-10-22 06:14:50,948 scrapers Enriching item 8/100: The artist from https://reddit.com/r/NonPoliticalTwitter/comments/1ocwvo1/the_artist/
+DEBUG 2025-10-22 06:14:53,134 scrapers Enriching item 9/100: Michael Jordan on if he still loves basketball: "I wish I could take a magic pill, put on shorts and go out and play the game of basketball today, because that's who I am. That type of competition, that type of competitiveness, is what I live for. And I miss it." from https://reddit.com/r/nba/comments/1ocuoio/michael_jordan_on_if_he_still_loves_basketball_i/
+DEBUG 2025-10-22 06:14:55,516 scrapers Enriching item 10/100: East wing of The White House from https://reddit.com/r/pics/comments/1ocqz5j/east_wing_of_the_white_house/
+DEBUG 2025-10-22 06:14:57,469 scrapers Enriching item 11/100: Speaker Johnson sued over refusal to swear in democrat needed for Epstein vote from https://reddit.com/r/videos/comments/1oculer/speaker_johnson_sued_over_refusal_to_swear_in/
+DEBUG 2025-10-22 06:15:01,814 scrapers Enriching item 12/100: Big coffee. ☕ from https://reddit.com/r/funny/comments/1ocskzq/big_coffee/
+DEBUG 2025-10-22 06:15:03,785 scrapers Enriching item 13/100: My Agent Scully for Halloween! from https://reddit.com/r/XFiles/comments/1ocx67b/my_agent_scully_for_halloween/
+DEBUG 2025-10-22 06:15:05,730 scrapers Enriching item 14/100: Thank you, Chicago, for not only being on the right side of history but leaving nature as if no one was ever there from https://reddit.com/r/illinois/comments/1octgz0/thank_you_chicago_for_not_only_being_on_the_right/
+DEBUG 2025-10-22 06:15:07,571 scrapers Enriching item 15/100: okay this made me smile from https://reddit.com/r/MadeMeSmile/comments/1ocs4pv/okay_this_made_me_smile/
+DEBUG 2025-10-22 06:15:09,581 scrapers Enriching item 16/100: Is this a language joke? I dont get it! from https://reddit.com/r/PeterExplainsTheJoke/comments/1ocx17i/is_this_a_language_joke_i_dont_get_it/
+DEBUG 2025-10-22 06:15:12,268 scrapers Enriching item 17/100: Got early to a concert just to have it ruined by someone recording themselves with flash during the whole show from https://reddit.com/r/mildlyinfuriating/comments/1ocsr7w/got_early_to_a_concert_just_to_have_it_ruined_by/
+DEBUG 2025-10-22 06:15:14,457 scrapers Enriching item 18/100: My painting came home from a show with a ribbon! “Solace”, 12x12”, oil on panel from https://reddit.com/r/painting/comments/1octs2c/my_painting_came_home_from_a_show_with_a_ribbon/
+DEBUG 2025-10-22 06:15:16,615 scrapers Enriching item 19/100: This is my deck, I don’t have a cat from https://reddit.com/r/aww/comments/1ocuatu/this_is_my_deck_i_dont_have_a_cat/
+DEBUG 2025-10-22 06:15:19,006 scrapers Enriching item 20/100: Special delivery! from https://reddit.com/r/Unexpected/comments/1ocvbxi/special_delivery/
+DEBUG 2025-10-22 06:15:20,953 scrapers Enriching item 21/100: Best use of thermochromics in mugs Ive ever seen from https://reddit.com/r/oddlysatisfying/comments/1ocx6a7/best_use_of_thermochromics_in_mugs_ive_ever_seen/
+DEBUG 2025-10-22 06:15:24,928 scrapers Enriching item 22/100: Tina Smith on the state of our union from https://reddit.com/r/minnesota/comments/1ocqc6b/tina_smith_on_the_state_of_our_union/
+DEBUG 2025-10-22 06:15:27,181 scrapers Enriching item 23/100: Work measuring contest from https://reddit.com/r/comics/comments/1ocwur1/work_measuring_contest/
+DEBUG 2025-10-22 06:15:29,638 scrapers Enriching item 24/100: MAGA outrage about Argentina continues from https://reddit.com/r/LeopardsAteMyFace/comments/1octiz7/maga_outrage_about_argentina_continues/
+DEBUG 2025-10-22 06:15:31,714 scrapers Enriching item 25/100: Chris Farley was a camp counselor. (1986) from https://reddit.com/r/OldSchoolCool/comments/1ocr9ov/chris_farley_was_a_camp_counselor_1986/
+DEBUG 2025-10-22 06:15:33,670 scrapers Enriching item 26/100: ‘I Gave Up My Salary’: Trump Goes on Incoherent Ramble Trying to Explain Why He’s Suing the DOJ for $239 Million from https://reddit.com/r/law/comments/1ocweey/i_gave_up_my_salary_trump_goes_on_incoherent/
+DEBUG 2025-10-22 06:15:35,939 scrapers Enriching item 27/100: What is your country’s “three fingers,” i.e. a subtle but dead giveaway that someone is lying about being from there? from https://reddit.com/r/AskTheWorld/comments/1ocfk25/what_is_your_countrys_three_fingers_ie_a_subtle/
+DEBUG 2025-10-22 06:15:37,990 scrapers Enriching item 28/100: A MAGA woman at a Pizza Hut in Gladstone, MO, tried to call ICE on a couple waiting for their food, telling them it’s “English only” in the U.S. She declared, “English is the capital of America,” and ordered them to “self deport back to Puerto Rico.” “I am not racist, I am standing up for America” from https://reddit.com/r/CringeTikToks/comments/1occ44c/a_maga_woman_at_a_pizza_hut_in_gladstone_mo_tried/
+DEBUG 2025-10-22 06:15:40,009 scrapers Enriching item 29/100: Social Security, Medicare and Medicaid are 'Going to Be Gone,' Donald Trump Warns from https://reddit.com/r/politics/comments/1ocucsp/social_security_medicare_and_medicaid_are_going/
+DEBUG 2025-10-22 06:15:42,151 scrapers Enriching item 30/100: This is what a Neanderthal looked like 130,000 to 40,000 years ago from https://reddit.com/r/interestingasfuck/comments/1ocgrhc/this_is_what_a_neanderthal_looked_like_130000_to/
+DEBUG 2025-10-22 06:15:44,020 scrapers Enriching item 31/100: Comer: “The evidence we gathered does not implicate President Trump in any way. Reporting, survivors testimony, and official documents show that Bill Clinton had far closer ties to Epstein.” from https://reddit.com/r/law/comments/1ocktoh/comer_the_evidence_we_gathered_does_not_implicate/
+DEBUG 2025-10-22 06:15:47,985 scrapers Enriching item 32/100: Chicago Suburbs: ICE has started patrolling Mount Pleasant neighborhoods prompting community members to show up from https://reddit.com/r/illinois/comments/1ocijb6/chicago_suburbs_ice_has_started_patrolling_mount/
+DEBUG 2025-10-22 06:15:50,070 scrapers Enriching item 33/100: East wing of The White House from https://reddit.com/r/pics/comments/1ocqz5j/east_wing_of_the_white_house/
+DEBUG 2025-10-22 06:15:52,331 scrapers Enriching item 34/100: You’re all un-American. from https://reddit.com/r/complaints/comments/1ocgjka/youre_all_unamerican/
+DEBUG 2025-10-22 06:15:54,588 scrapers Enriching item 35/100: This is the power and core difference between the #1 ranked UFC fighter and a normal guy from https://reddit.com/r/interestingasfuck/comments/1octqc0/this_is_the_power_and_core_difference_between_the/
+DEBUG 2025-10-22 06:15:56,719 scrapers Enriching item 36/100: Jellyroll screaming at a shoe store kid from https://reddit.com/r/TikTokCringe/comments/1oceetl/jellyroll_screaming_at_a_shoe_store_kid/
+DEBUG 2025-10-22 06:15:58,907 scrapers Enriching item 37/100: What’s a red flag you happily ignored because they were hot? from https://reddit.com/r/AskReddit/comments/1occghc/whats_a_red_flag_you_happily_ignored_because_they/
+DEBUG 2025-10-22 06:16:01,395 scrapers Enriching item 38/100: ‘Sold us out’: Farmers outraged at Trump’s Argentina beef deal from https://reddit.com/r/politics/comments/1occw07/sold_us_out_farmers_outraged_at_trumps_argentina/
+DEBUG 2025-10-22 06:16:03,699 scrapers Enriching item 39/100: Actors that you loved as a kid, but grew up realizing there horrible people in real life. from https://reddit.com/r/moviecritic/comments/1ockktk/actors_that_you_loved_as_a_kid_but_grew_up/
+DEBUG 2025-10-22 06:16:10,664 scrapers Enriching item 40/100: AWS crash causes $2,000 Smart Beds to overheat and get stuck upright from https://reddit.com/r/nottheonion/comments/1ocgg43/aws_crash_causes_2000_smart_beds_to_overheat_and/
+DEBUG 2025-10-22 06:16:12,702 scrapers Enriching item 41/100: It’s fine, I didn’t want to have fun anyway. from https://reddit.com/r/povertyfinance/comments/1oct0nm/its_fine_i_didnt_want_to_have_fun_anyway/
+DEBUG 2025-10-22 06:16:16,809 scrapers Enriching item 42/100: AITA for not letting my boyfriend move into my apartment after he got evicted, even though I have space? from https://reddit.com/r/AITA_WIBTA_PUBLIC/comments/1ocl4nk/aita_for_not_letting_my_boyfriend_move_into_my/
+DEBUG 2025-10-22 06:16:18,702 scrapers Enriching item 43/100: Tony Hawk at 52 landing possibly his last 720 from https://reddit.com/r/nextfuckinglevel/comments/1ocsdt3/tony_hawk_at_52_landing_possibly_his_last_720/
+DEBUG 2025-10-22 06:16:21,407 scrapers Enriching item 44/100: ICE agents complained about treatment from https://reddit.com/r/CringeTikToks/comments/1octtc2/ice_agents_complained_about_treatment/
+DEBUG 2025-10-22 06:16:23,240 scrapers Enriching item 45/100: The artist from https://reddit.com/r/NonPoliticalTwitter/comments/1ocwvo1/the_artist/
+DEBUG 2025-10-22 06:16:25,267 scrapers Enriching item 46/100: You think your cookies being thrown out is bad? We throw this out daily. from https://reddit.com/r/mildlyinfuriating/comments/1ocezso/you_think_your_cookies_being_thrown_out_is_bad_we/
+DEBUG 2025-10-22 06:16:27,848 scrapers Enriching item 47/100: Pirates of the Caribbean themed decorations from https://reddit.com/r/nextfuckinglevel/comments/1oc8n4q/pirates_of_the_caribbean_themed_decorations/
+DEBUG 2025-10-22 06:16:29,788 scrapers Enriching item 48/100: Donald Trump’s Meeting with Vladimir Putin Called Off from https://reddit.com/r/worldnews/comments/1ocldi2/donald_trumps_meeting_with_vladimir_putin_called/
+DEBUG 2025-10-22 06:16:31,658 scrapers Enriching item 49/100: Michael Jordan on if he still loves basketball: "I wish I could take a magic pill, put on shorts and go out and play the game of basketball today, because that's who I am. That type of competition, that type of competitiveness, is what I live for. And I miss it." from https://reddit.com/r/nba/comments/1ocuoio/michael_jordan_on_if_he_still_loves_basketball_i/
+DEBUG 2025-10-22 06:16:34,027 scrapers Enriching item 50/100: HBO Max Raises Prices Across All Plans Effective Immediately from https://reddit.com/r/movies/comments/1occk82/hbo_max_raises_prices_across_all_plans_effective/
+DEBUG 2025-10-22 06:16:36,283 scrapers Enriching item 51/100: Authorities in Atlanta say they stopped a mass shooting at one of the world's busiest airports from https://reddit.com/r/news/comments/1ocppeg/authorities_in_atlanta_say_they_stopped_a_mass/
+DEBUG 2025-10-22 06:16:41,437 scrapers Enriching item 52/100: Car crashes into White House security gate. from https://reddit.com/r/news/comments/1ocyi3x/car_crashes_into_white_house_security_gate/
+DEBUG 2025-10-22 06:16:44,149 scrapers Enriching item 53/100: Suspect ‘gravely wounded’ and US marshal injured in Los Angeles immigration enforcement incident from https://reddit.com/r/news/comments/1oclf3y/suspect_gravely_wounded_and_us_marshal_injured_in/
+DEBUG 2025-10-22 06:16:50,206 scrapers Enriching item 54/100: American chess grandmaster Daniel Naroditsky dies at 29 from https://reddit.com/r/news/comments/1ocfp2x/american_chess_grandmaster_daniel_naroditsky_dies/
+DEBUG 2025-10-22 06:16:54,008 scrapers Enriching item 55/100: Pardoned Jan. 6 rioter accused of threatening US Democratic leader Jeffries from https://reddit.com/r/news/comments/1ocdr9u/pardoned_jan_6_rioter_accused_of_threatening_us/
+DEBUG 2025-10-22 06:16:57,353 scrapers Enriching item 56/100: National Guard could stay in Washington, DC through summer 2026: Lawsuit from https://reddit.com/r/news/comments/1ocv5if/national_guard_could_stay_in_washington_dc/
+DEBUG 2025-10-22 06:16:59,635 scrapers Enriching item 57/100: Warner Bros. Discovery puts itself up for sale from https://reddit.com/r/news/comments/1ocebd5/warner_bros_discovery_puts_itself_up_for_sale/
+DEBUG 2025-10-22 06:17:01,748 scrapers Enriching item 58/100: A man took videos as his home floated away with him inside in Alaska's storms from https://reddit.com/r/news/comments/1oclfif/a_man_took_videos_as_his_home_floated_away_with/
+DEBUG 2025-10-22 06:17:03,590 scrapers Enriching item 59/100: Scholarship for Black students at UC San Diego rebranded after lawsuit argued it was discriminatory from https://reddit.com/r/news/comments/1ocov3l/scholarship_for_black_students_at_uc_san_diego/
+DEBUG 2025-10-22 06:17:11,078 scrapers Enriching item 60/100: CIA playing ‘most important part’ in US strikes in the Caribbean, sources say | CIA from https://reddit.com/r/news/comments/1ocdftt/cia_playing_most_important_part_in_us_strikes_in/
+DEBUG 2025-10-22 06:17:13,294 scrapers Enriching item 61/100: Hardliner conservative Sanae Takaichi becomes Japan’s first female leader | CNN from https://reddit.com/r/news/comments/1oc62oy/hardliner_conservative_sanae_takaichi_becomes/
+DEBUG 2025-10-22 06:17:18,091 scrapers Enriching item 62/100: Books about race and gender to be returned to school libraries on some military bases from https://reddit.com/r/news/comments/1ochxch/books_about_race_and_gender_to_be_returned_to/
+DEBUG 2025-10-22 06:17:20,282 scrapers Enriching item 63/100: Nicolas Sarkozy enters prison to begin five-year sentence over criminal conspiracy from https://reddit.com/r/news/comments/1oc8jfa/nicolas_sarkozy_enters_prison_to_begin_fiveyear/
+DEBUG 2025-10-22 06:17:22,294 scrapers Enriching item 64/100: US appeals court lets Trump send troops to Portland from https://reddit.com/r/news/comments/1obxjl6/us_appeals_court_lets_trump_send_troops_to/
+DEBUG 2025-10-22 06:17:24,465 scrapers Enriching item 65/100: Ontario man faces possible prison time in Ethiopia for having walkie-talkies deemed military equipment from https://reddit.com/r/news/comments/1ocauee/ontario_man_faces_possible_prison_time_in/
+DEBUG 2025-10-22 06:17:26,766 scrapers Enriching item 66/100: Artificial intelligence used to make Kingston school threat from https://reddit.com/r/news/comments/1ocazt6/artificial_intelligence_used_to_make_kingston/
+DEBUG 2025-10-22 06:17:29,275 scrapers Enriching item 67/100: Woman trying to burn cockroach sets South Korea apartment ablaze from https://reddit.com/r/news/comments/1oc7gu4/woman_trying_to_burn_cockroach_sets_south_korea/
+DEBUG 2025-10-22 06:17:31,243 scrapers Enriching item 68/100: At least 135 mutilated bodies of Palestinians had been held at notorious Israeli jail, say Gaza officials | Gaza from https://reddit.com/r/news/comments/1obrhay/at_least_135_mutilated_bodies_of_palestinians_had/
+DEBUG 2025-10-22 06:17:34,014 scrapers Enriching item 69/100: Supreme Court will consider whether people who regularly smoke pot can legally own guns from https://reddit.com/r/news/comments/1obj9xx/supreme_court_will_consider_whether_people_who/
+DEBUG 2025-10-22 06:17:36,679 scrapers Enriching item 70/100: Instagram shows more ‘eating disorder adjacent’ content to vulnerable teens, internal Meta research shows from https://reddit.com/r/news/comments/1obtadr/instagram_shows_more_eating_disorder_adjacent/
+DEBUG 2025-10-22 06:17:38,762 scrapers Enriching item 71/100: Life-changing eye implant helps blind patients read again from https://reddit.com/r/news/comments/1oc4mo7/lifechanging_eye_implant_helps_blind_patients/
+DEBUG 2025-10-22 06:17:42,871 scrapers Enriching item 72/100: Argentina formalizes $20bn currency swap deal with US | Argentina from https://reddit.com/r/news/comments/1obn81v/argentina_formalizes_20bn_currency_swap_deal_with/
+DEBUG 2025-10-22 06:17:45,175 scrapers Enriching item 73/100: Man with gun arrested at Hartsfield-Jackson Atlanta airport after making threats from https://reddit.com/r/news/comments/1obrn0w/man_with_gun_arrested_at_hartsfieldjackson/
+DEBUG 2025-10-22 06:17:47,336 scrapers Enriching item 74/100: Amazon Web Services outage hitting platforms around world ‘showing signs of recovery’ from https://reddit.com/r/news/comments/1obh7vx/amazon_web_services_outage_hitting_platforms/
+DEBUG 2025-10-22 06:17:49,794 scrapers Enriching item 75/100: Giuffre thought she might 'die a sex slave' at hands of Epstein and his circle, memoir reveals from https://reddit.com/r/news/comments/1obcyhc/giuffre_thought_she_might_die_a_sex_slave_at/
+DEBUG 2025-10-22 06:17:52,177 scrapers Enriching item 76/100: /r/WorldNews Live Thread: Russian Invasion of Ukraine Day 1336, Part 1 (Thread #1483) from https://reddit.com/r/worldnews/comments/1ocy9ri/rworldnews_live_thread_russian_invasion_of/
+DEBUG 2025-10-22 06:17:54,226 scrapers Enriching item 77/100: Donald Trump’s Meeting with Vladimir Putin Called Off from https://reddit.com/r/worldnews/comments/1ocldi2/donald_trumps_meeting_with_vladimir_putin_called/
+DEBUG 2025-10-22 06:17:56,621 scrapers Enriching item 78/100: North Korea has fired a ballistic missile toward the east, Seoul says from https://reddit.com/r/worldnews/comments/1ocvptx/north_korea_has_fired_a_ballistic_missile_toward/
+DEBUG 2025-10-22 06:17:58,462 scrapers Enriching item 79/100: Half of Russia’s refineries offline as Ukraine expands long-range strike arsenal from https://reddit.com/r/worldnews/comments/1ockdui/half_of_russias_refineries_offline_as_ukraine/
+DEBUG 2025-10-22 06:18:00,495 scrapers Enriching item 80/100: Ukraine uses British Storm Shadow cruise missiles to strike Russian chemical plant from https://reddit.com/r/worldnews/comments/1ocr8ph/ukraine_uses_british_storm_shadow_cruise_missiles/
+DEBUG 2025-10-22 06:18:02,731 scrapers Enriching item 81/100: Poland issues Putin arrest warning ahead of Trump meeting from https://reddit.com/r/worldnews/comments/1oc9uhb/poland_issues_putin_arrest_warning_ahead_of_trump/
+DEBUG 2025-10-22 06:18:06,794 scrapers Enriching item 82/100: Ukraine hits Russian chemical plant with UK-made Storm Shadow missiles from https://reddit.com/r/worldnews/comments/1ocx947/ukraine_hits_russian_chemical_plant_with_ukmade/
+DEBUG 2025-10-22 06:18:08,968 scrapers Enriching item 83/100: UN experts say U.S. strikes against Venezuela in international waters amount to ‘extrajudicial executions’ from https://reddit.com/r/worldnews/comments/1ocqghe/un_experts_say_us_strikes_against_venezuela_in/
+DEBUG 2025-10-22 06:18:10,953 scrapers Enriching item 84/100: Key Russian Military Rail Link to St. Petersburg Disrupted by Explosion Near NATO Border from https://reddit.com/r/worldnews/comments/1oci8jh/key_russian_military_rail_link_to_st_petersburg/
+DEBUG 2025-10-22 06:18:13,766 scrapers Enriching item 85/100: NATO country could deploy troops to Ukraine: Defense Secretary from https://reddit.com/r/worldnews/comments/1ocdj6s/nato_country_could_deploy_troops_to_ukraine/
+DEBUG 2025-10-22 06:18:15,811 scrapers Enriching item 86/100: Anti-immigrant protesters burn police van in Dublin after young girl attacked from https://reddit.com/r/worldnews/comments/1ocpxms/antiimmigrant_protesters_burn_police_van_in/
+DEBUG 2025-10-22 06:18:18,340 scrapers Enriching item 87/100: Finland’s foreign minister to the West: Ukraine doesn’t need help to surrender — it needs strength to win from https://reddit.com/r/worldnews/comments/1oczgcc/finlands_foreign_minister_to_the_west_ukraine/
+DEBUG 2025-10-22 06:18:21,031 scrapers Enriching item 88/100: Putin–Trump summit in Budapest on brink of collapse — CNN from https://reddit.com/r/worldnews/comments/1oc6y8w/putintrump_summit_in_budapest_on_brink_of/
+DEBUG 2025-10-22 06:18:23,135 scrapers Enriching item 89/100: Russia responds to reports Trump, Putin can travel on same plane from https://reddit.com/r/worldnews/comments/1oca9jw/russia_responds_to_reports_trump_putin_can_travel/
+DEBUG 2025-10-22 06:18:25,564 scrapers Enriching item 90/100: Norway Scrambles F-35s to Confront Russian Recon Jet Near NATO Airspace from https://reddit.com/r/worldnews/comments/1ocjfvm/norway_scrambles_f35s_to_confront_russian_recon/
+DEBUG 2025-10-22 06:18:27,764 scrapers Enriching item 91/100: Don’t use AI to tell you how to vote in election, says Dutch watchdog from https://reddit.com/r/worldnews/comments/1oci8mx/dont_use_ai_to_tell_you_how_to_vote_in_election/
+DEBUG 2025-10-22 06:18:31,994 scrapers Enriching item 92/100: Ukrainian Forces Strike Bryansk Chemical Plant With Storm Shadow Missiles from https://reddit.com/r/worldnews/comments/1ocxtiq/ukrainian_forces_strike_bryansk_chemical_plant/
+DEBUG 2025-10-22 06:18:45,765 scrapers Enriching item 93/100: Poland, Romania foil Russian exploding parcels plot, Warsaw says from https://reddit.com/r/worldnews/comments/1occ3y9/poland_romania_foil_russian_exploding_parcels/
+ERROR 2025-10-22 06:19:16,127 scrapers Error fetching https://reddit.com/r/worldnews/comments/1occ3y9/poland_romania_foil_russian_exploding_parcels/ (attempt 1): 
+DEBUG 2025-10-22 06:19:22,122 scrapers Enriching item 94/100: Canada's annual inflation rate rose 2.4% in September as grocery prices keep creeping up from https://reddit.com/r/worldnews/comments/1occr3j/canadas_annual_inflation_rate_rose_24_in/
+DEBUG 2025-10-22 06:19:24,188 scrapers Enriching item 95/100: China eyes currency swap with Japan and South Korea amid trade tensions: source from https://reddit.com/r/worldnews/comments/1ocv5jl/china_eyes_currency_swap_with_japan_and_south/
+DEBUG 2025-10-22 06:19:25,974 scrapers Enriching item 96/100: Russian hard line on Ukraine ceasefire appears to jeopardise Putin-Trump summit from https://reddit.com/r/worldnews/comments/1ocjxsr/russian_hard_line_on_ukraine_ceasefire_appears_to/
+DEBUG 2025-10-22 06:19:27,903 scrapers Enriching item 97/100: Poland arrests suspected saboteurs amid fears of Russian ‘hybrid warfare’ from https://reddit.com/r/worldnews/comments/1ocexm3/poland_arrests_suspected_saboteurs_amid_fears_of/
+DEBUG 2025-10-22 06:19:29,848 scrapers Enriching item 98/100: Israel urges Canadian PM Carney to drop pledge to arrest Netanyahu from https://reddit.com/r/worldnews/comments/1ocggdb/israel_urges_canadian_pm_carney_to_drop_pledge_to/
+DEBUG 2025-10-22 06:19:31,855 scrapers Enriching item 99/100: No plans for Putin-Trump summit in 'immediate future,' Lavrov-Rubio meeting also shelved from https://reddit.com/r/worldnews/comments/1ocsajg/no_plans_for_putintrump_summit_in_immediate/
+DEBUG 2025-10-22 06:19:33,503 scrapers Enriching item 100/100: Ecuador says it has no evidence that survivor of a US strike in the Caribbean committed any crime from https://reddit.com/r/worldnews/comments/1obx24w/ecuador_says_it_has_no_evidence_that_survivor_of/
+INFO 2025-10-22 06:19:35,294 scrapers Finished content enrichment. Total items processed: 100
+INFO 2025-10-22 06:19:35,294 tasks Enriched 100 items with full content
+INFO 2025-10-22 06:19:35,295 tasks Preparing to save 100 items to the database.
+INFO 2025-10-22 06:19:35,296 tasks Found 0 existing items for today. They will be skipped.
+INFO 2025-10-22 06:19:36,340 tasks Successfully bulk-created 100 new trending items.
+INFO 2025-10-22 06:19:36,340 tasks Saved 100 items to database
+INFO 2025-10-22 06:19:36,363 tasks Trending content scraping completed successfully
+INFO 2025-10-22 06:19:36,383 tasks Starting PDF generation task
+INFO 2025-10-22 06:19:36,389 tasks Generating PDF for Social_Media (1 items)
+INFO 2025-10-22 06:19:36,413 pdf_generator Generated PDF for Social_Media: 4834 bytes
+INFO 2025-10-22 06:19:36,456 tasks PDF generated successfully: social_media_trends_2025-10-22.pdf
+INFO 2025-10-22 06:19:36,467 tasks PDF generation completed. Generated 1 reports
+INFO 2025-10-22 06:21:51,295 basehttp "GET /admin/trending/dailytrendingreport/ HTTP/1.1" 200 20715
+INFO 2025-10-22 06:21:51,315 basehttp "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,317 basehttp "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,318 basehttp "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,320 basehttp "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,322 basehttp "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,323 basehttp "GET /static/admin/js/jquery.init.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,326 basehttp "GET /static/admin/css/changelists.css HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,326 basehttp "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,330 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:21:51,331 basehttp "GET /static/admin/js/core.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,332 basehttp "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,360 basehttp "GET /static/admin/js/actions.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,362 basehttp "GET /static/admin/js/urlify.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,365 basehttp "GET /static/admin/js/prepopulate.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,375 basehttp "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,405 basehttp "GET /static/admin/img/search.svg HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,421 basehttp "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,438 basehttp "GET /static/admin/js/filters.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,443 basehttp "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,443 basehttp "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,444 basehttp "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:51,449 basehttp "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:54,085 basehttp "GET /admin/trending/dailytrendingreport/67af15f1-a692-4c71-a075-37ed83d15c71/change/ HTTP/1.1" 200 25147
+INFO 2025-10-22 06:21:54,100 basehttp "GET /static/admin/css/forms.css HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:54,105 basehttp "GET /static/admin/js/calendar.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:54,106 basehttp "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:54,110 basehttp "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:54,111 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:21:54,145 basehttp "GET /static/admin/css/widgets.css HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:54,145 basehttp "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:54,201 basehttp "GET /static/admin/js/change_form.js HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:54,271 basehttp "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 304 0
+INFO 2025-10-22 06:21:57,941 basehttp "GET /media/trending/daily_reports/2025/10/22/social_media_trends_2025-10-22.pdf HTTP/1.1" 200 4834
+INFO 2025-10-22 06:22:08,050 basehttp "GET /admin/trending/dailytrendingreport/67af15f1-a692-4c71-a075-37ed83d15c71/change/ HTTP/1.1" 200 25147
+INFO 2025-10-22 06:22:13,798 basehttp "GET /admin/trending/scrapinglog/ HTTP/1.1" 200 20345
+INFO 2025-10-22 06:22:13,818 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:22:15,448 basehttp "GET /admin/trending/scrapinglog/b31bb8cc-cc65-4b33-8be7-681e2c3c41ee/change/ HTTP/1.1" 200 22753
+INFO 2025-10-22 06:22:15,468 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:22:18,373 basehttp "GET /admin/trending/scrapinglog/ HTTP/1.1" 200 20345
+INFO 2025-10-22 06:22:21,266 basehttp "GET /admin/trending/scrapinglog/b31bb8cc-cc65-4b33-8be7-681e2c3c41ee/change/ HTTP/1.1" 200 22753
+INFO 2025-10-22 06:22:21,286 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:22:26,660 basehttp "GET /admin/trending/scrapinglog/ HTTP/1.1" 200 20345
+INFO 2025-10-22 06:22:26,682 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:22:29,589 basehttp "GET /admin/trending/trendingsource/ HTTP/1.1" 200 22617
+INFO 2025-10-22 06:22:29,608 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:22:36,022 basehttp "GET /admin/trending/trendingsource/4/change/ HTTP/1.1" 200 19824
+INFO 2025-10-22 06:22:36,041 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:22:43,141 basehttp "GET /admin/trending/trendingsource/ HTTP/1.1" 200 22617
+INFO 2025-10-22 06:22:45,859 basehttp "GET /admin/trending/trending/ HTTP/1.1" 200 22490
+INFO 2025-10-22 06:22:45,880 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:22:50,154 basehttp "GET /admin/trending/trending/ca8e3d7a-f0e7-46e2-8456-17c1585bdbd5/change/ HTTP/1.1" 200 43924
+INFO 2025-10-22 06:22:50,173 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:22:50,176 basehttp "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 304 0
+INFO 2025-10-22 06:22:50,263 basehttp "GET /static/admin/img/icon-clock.svg HTTP/1.1" 304 0
+INFO 2025-10-22 06:23:08,385 basehttp "GET /admin/trending/trendingcategory/ HTTP/1.1" 200 17344
+INFO 2025-10-22 06:23:08,417 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:23:18,006 basehttp "GET /admin/trending/trendingcategory/1/change/ HTTP/1.1" 200 18563
+INFO 2025-10-22 06:23:18,027 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:23:20,810 basehttp "GET /admin/trending/scrapinglog/ HTTP/1.1" 200 20345
+INFO 2025-10-22 06:23:20,832 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:23:23,872 basehttp "GET /admin/trending/dailytrendingreport/ HTTP/1.1" 200 20715
+INFO 2025-10-22 06:23:23,891 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-10-22 06:23:27,767 basehttp "GET /media/trending/daily_reports/2025/10/22/social_media_trends_2025-10-22.pdf HTTP/1.1" 304 0
